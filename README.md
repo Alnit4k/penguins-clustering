@@ -1,4 +1,4 @@
-# 🐧 Clusterização de Espécies de Pinguins — K-Means
+#  Clusterização de Espécies de Pinguins — K-Means
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.x-F7931E?logo=scikitlearn&logoColor=white)
@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Sobre o Projeto
+##  Sobre o Projeto
 
 Aplicação do algoritmo de **K-Means** para clusterização de espécies de pinguins da Antártica com base em características físicas mensuráveis, sem uso de rótulos.
 
@@ -18,7 +18,7 @@ Este projeto é parte do **Módulo 33 – Modelos Avançados** do curso de Ciên
 
 ---
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Explorar e limpar o dataset `penguins` do Seaborn
 - Remover variáveis categóricas e valores ausentes
@@ -30,7 +30,7 @@ Este projeto é parte do **Módulo 33 – Modelos Avançados** do curso de Ciên
 
 ---
 
-## 📂 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```
 penguins-clustering/
@@ -42,7 +42,7 @@ penguins-clustering/
 
 ---
 
-## 🔍 Dataset — Penguins (Palmer Station, Antártica)
+##  Dataset — Penguins (Palmer Station, Antártica)
 
 | Feature             | Descrição                              |
 |---------------------|----------------------------------------|
@@ -56,7 +56,7 @@ penguins-clustering/
 
 ---
 
-## 🔬 Etapas do Projeto
+##  Etapas do Projeto
 
 ### 1. Limpeza
 - Remoção de linhas com valores nulos (`dropna`)
@@ -86,7 +86,7 @@ Os centroides foram desnormalizados para interpretação no espaço original dos
 
 ---
 
-## 📊 Insights
+##  Insights
 
 - O K-Means com `k=3` conseguiu separar os pinguins em grupos fisicamente distintos
 - Pinguins **Gentoo** se destacam por maior massa corporal e barbatanas mais longas
@@ -95,7 +95,7 @@ Os centroides foram desnormalizados para interpretação no espaço original dos
 
 ---
 
-## 🌍 Outras Aplicações de Clusterização
+##  Outras Aplicações de Clusterização
 
 1. Classificação de astros no universo com base em luminosidade e comportamento espectral
 2. Detecção de spam vs. não-spam em e-mails
@@ -103,7 +103,7 @@ Os centroides foram desnormalizados para interpretação no espaço original dos
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 | Biblioteca          | Uso                                     |
 |---------------------|-----------------------------------------|
@@ -115,7 +115,7 @@ Os centroides foram desnormalizados para interpretação no espaço original dos
 
 ---
 
-## ▶️ Como Executar
+##  Como Executar
 
 ```bash
 git clone https://github.com/Alnit4k/penguins-clustering.git
@@ -128,7 +128,7 @@ jupyter notebook
 
 ---
 
-## 👤 Autor
+##  Autor
 
 **Misael** — Estudante de Ciência de Dados pela EBAC  
 [GitHub](https://github.com/Alnit4k)
